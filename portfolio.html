@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YL7MBE963T"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-YL7MBE963T');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Design Gráfico | Edson Egilio</title>
+    <meta name="description" content="Design gráfico, do nanquim à IA: uma seleção de marcas, identidades visuais e aplicações desenvolvidas por Edson Egilio em mais de 35 anos de carreira.">
+    <link rel="canonical" href="https://edsonegilio.com.br/portfolio">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="https://edsonegilio.com.br/portfolio">
+    <meta property="og:site_name" content="Egilio Consultoria">
+    <meta property="og:title" content="Design Gráfico, do Nanquim à IA | Portfólio de Edson Egilio">
+    <meta property="og:description" content="Mais de 35 anos acompanhando a evolução do design: uma seleção de marcas e identidades visuais criadas por Edson Egilio.">
+    <meta property="og:image" content="https://edsonegilio.com.br/assets/portfolio/arcanjos-fc-emblema.webp">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Design Gráfico, do Nanquim à IA | Portfólio de Edson Egilio">
+    <meta name="twitter:description" content="Mais de 35 anos acompanhando a evolução do design: uma seleção de marcas e identidades visuais criadas por Edson Egilio.">
+    <meta name="twitter:image" content="https://edsonegilio.com.br/assets/portfolio/arcanjos-fc-emblema.webp">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-blue': '#1e3a5f',
+                        'brand-blueDark': '#152938',
+                        'brand-blueLight': '#2d567f',
+                        'brand-gold': '#c9a961',
+                        'brand-goldLight': '#e3cd97',
+                        'brand-nude': '#f5f1ed',
+                        'brand-nude-50': '#faf8f6',
+                        'brand-nude-200': '#e8e3dd',
+                        'brand-black': '#1a1a1a',
+                    },
+                    fontFamily: {
+                        'display': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 5rem;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.9s ease-out both;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.6s cubic-bezier(.22,1,.36,1), transform 0.6s cubic-bezier(.22,1,.36,1);
+            will-change: opacity, transform;
+        }
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-1.is-visible { transition-delay: .06s; }
+        .reveal-2.is-visible { transition-delay: .12s; }
+        .reveal-3.is-visible { transition-delay: .18s; }
+        .reveal-4.is-visible { transition-delay: .24s; }
+        .reveal-5.is-visible { transition-delay: .30s; }
+        .reveal-6.is-visible { transition-delay: .36s; }
+        .reveal-7.is-visible { transition-delay: .42s; }
+        .reveal-8.is-visible { transition-delay: .48s; }
+        .reveal-9.is-visible { transition-delay: .54s; }
+        .reveal-10.is-visible { transition-delay: .60s; }
+        .reveal-11.is-visible { transition-delay: .66s; }
+
+        .card-hover {
+            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 24px 48px rgba(30, 58, 95, 0.14);
+        }
+
+        .blob {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(70px);
+            opacity: 0.35;
+            animation: blobFloat 14s ease-in-out infinite;
+        }
+        .blob-2 { animation-delay: -5s; animation-duration: 18s; }
+        .blob-3 { animation-delay: -9s; animation-duration: 16s; }
+        @keyframes blobFloat {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(24px, -28px) scale(1.08); }
+            66% { transform: translate(-20px, 18px) scale(0.95); }
+        }
+
+        #siteNav {
+            background: rgba(250, 248, 246, 0.82);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .portfolio-media img {
+            transition: transform 0.7s cubic-bezier(.22,1,.36,1);
+        }
+        .portfolio-media:hover img {
+            transform: scale(1.045);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .fade-in { animation: none; }
+            .reveal { opacity: 1; transform: none; transition: none; }
+            .blob { animation: none; }
+            .portfolio-media img { transition: none; }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- ===================== NAV ===================== -->
+    <header id="siteNav" class="fixed top-0 inset-x-0 z-50 border-b border-brand-nude-200">
+        <nav class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2.5 font-display font-bold text-lg text-brand-blue">
+                <span class="w-9 h-9 rounded-full bg-brand-blue text-white flex items-center justify-center text-xs font-display font-bold">EE</span>
+                <span class="hidden sm:inline">Edson Egilio</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-brand-black/80">
+                <a href="/#servicos" class="hover:text-brand-blue transition-colors">Serviços</a>
+                <a href="/portfolio" class="text-brand-blue">Portfólio</a>
+                <a href="/#sobre" class="hover:text-brand-blue transition-colors">Sobre</a>
+                <a href="/#faq" class="hover:text-brand-blue transition-colors">FAQ</a>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <a href="https://wa.me/5515991220741?text=Ol%C3%A1%20Edson%2C%20vi%20seu%20portf%C3%B3lio%20de%20design%20e%20quero%20criar%20uma%20identidade%20visual%20para%20o%20meu%20neg%C3%B3cio"
+                   target="_blank" rel="noopener"
+                   class="hidden sm:inline-flex items-center gap-2 bg-brand-blue text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-brand-blueDark transition-colors">
+                    WhatsApp
+                </a>
+                <button id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"
+                        class="md:hidden w-11 h-11 flex items-center justify-center rounded-lg hover:bg-brand-nude-200/60 transition-colors">
+                    <svg id="menuIconOpen" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e3a5f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    <svg id="menuIconClose" class="hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e3a5f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobileMenu" class="hidden md:hidden bg-brand-nude-50 border-t border-brand-nude-200 px-6 py-4 flex flex-col gap-1 text-base font-semibold text-brand-black">
+            <a href="/#servicos" class="py-3">Serviços</a>
+            <a href="/portfolio" class="py-3 text-brand-blue">Portfólio</a>
+            <a href="/#sobre" class="py-3">Sobre</a>
+            <a href="/#faq" class="py-3">FAQ</a>
+            <a href="https://wa.me/5515991220741?text=Ol%C3%A1%20Edson%2C%20vi%20seu%20portf%C3%B3lio%20de%20design%20e%20quero%20criar%20uma%20identidade%20visual%20para%20o%20meu%20neg%C3%B3cio"
+               target="_blank" rel="noopener"
+               class="mt-2 inline-flex items-center justify-center gap-2 bg-brand-blue text-white px-5 py-3 rounded-full">
+                Falar no WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="relative flex items-center justify-center bg-gradient-to-br from-brand-nude-50 to-white px-6 pt-36 pb-20 md:pt-44 md:pb-24 overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+            <div class="blob w-80 h-80 bg-brand-gold -top-10 -left-16"></div>
+            <div class="blob blob-2 w-96 h-96 bg-brand-blue top-1/4 -right-20"></div>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto text-center fade-in">
+            <span class="inline-flex items-center gap-2 bg-white/70 border border-brand-nude-200 text-brand-blue text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full mb-6 shadow-sm">
+                Portfólio
+            </span>
+
+            <h1 class="font-display text-4xl md:text-6xl font-bold text-brand-blue mb-5 leading-tight">
+                Design Gráfico, do Nanquim à IA
+            </h1>
+
+            <p class="text-xl md:text-2xl text-gray-700 mb-6 max-w-2xl mx-auto leading-relaxed">
+                Edson Egilio, mais de 35 anos acompanhando a evolução do design.
+            </p>
+
+            <p class="text-base md:text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                Da prancheta e do nanquim das redações, passando pelo desktop publishing, até a inteligência
+                artificial de hoje — uma seleção de marcas e identidades visuais desenvolvidas ao longo da
+                carreira, para negócios dos mais diversos setores.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===================== GRADE DO PORTFÓLIO ===================== -->
+    <section class="py-16 md:py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+
+            <div class="grid md:grid-cols-3 gap-6 md:gap-8" style="grid-auto-flow: dense;">
+
+                <!-- Arcanjos FC - emblema -->
+                <figure class="reveal reveal-1 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-blueDark">
+                        <img src="assets/portfolio/arcanjos-fc-emblema.webp" alt="Brasão do Arcanjos Futebol Clube, escudo azul e dourado com asas e bola"
+                             class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Arcanjos Futebol Clube</p>
+                        <p class="text-sm text-gray-500">Brasão oficial</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Arcanjos FC - uniforme (mockup, wide) -->
+                <figure class="reveal reveal-2 group md:col-span-2 bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[16/9] md:aspect-[21/9] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/arcanjos-fc-uniforme.webp" alt="Mockup do uniforme de jogo do Arcanjos Futebol Clube, camisa, calção e meião"
+                             class="w-full h-full object-contain" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Arcanjos Futebol Clube</p>
+                        <p class="text-sm text-gray-500">Aplicação em uniforme de jogo</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Cia Horus -->
+                <figure class="reveal reveal-3 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-blueDark">
+                        <img src="assets/portfolio/cia-horus.webp" alt="Logotipo Cia Horus, símbolo de olho estilizado em azul"
+                             class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Cia Horus</p>
+                        <p class="text-sm text-gray-500">Marca e símbolo</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Legal Hemp -->
+                <figure class="reveal reveal-4 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-emerald-800">
+                        <img src="assets/portfolio/legal-hemp.webp" alt="Logotipo Legal Hemp, folha e martelo de juiz em verde"
+                             class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Legal Hemp</p>
+                        <p class="text-sm text-gray-500">Identidade visual</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Despertar Ser -->
+                <figure class="reveal reveal-5 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/despertar-ser.webp" alt="Logotipo Despertar Ser, flor geométrica dourada e cinza"
+                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Despertar Ser</p>
+                        <p class="text-sm text-gray-500">Marca para projeto de bem-estar</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Café Preto -->
+                <figure class="reveal reveal-6 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/cafe-preto.webp" alt="Logotipo Café Preto, bistrô e café, letras manuscritas em marrom"
+                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Café Preto</p>
+                        <p class="text-sm text-gray-500">Identidade para bistrô e café</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Café Preto - mockup cartão (wide) -->
+                <figure class="reveal reveal-7 group md:col-span-2 bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[16/9] md:aspect-[21/9] overflow-hidden bg-[#ede3d3]">
+                        <img src="assets/portfolio/cafe-preto-mockup-cartao.webp" alt="Mockup de cartão de visita da marca Café Preto sobre superfície clara"
+                             class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Café Preto</p>
+                        <p class="text-sm text-gray-500">Mockup de cartão de visita</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Instituto Tropeirismo -->
+                <figure class="reveal reveal-8 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/instituto-tropeirismo.webp" alt="Selo do Instituto Cristóvão Pereira de Abreu, centro de estudos do tropeirismo"
+                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Instituto Cristóvão Pereira de Abreu</p>
+                        <p class="text-sm text-gray-500">Selo institucional</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Shinki Aikido -->
+                <figure class="reveal reveal-9 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/shinki-aikido.webp" alt="Logotipo Shinki Aikido, emblema circular vermelho"
+                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Shinki Aikido</p>
+                        <p class="text-sm text-gray-500">Identidade para dojo</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Fábrica de Clientes -->
+                <figure class="reveal reveal-10 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-[#cdbfa8]">
+                        <img src="assets/portfolio/fabrica-de-clientes.webp" alt="Logotipo Fábrica de Clientes, ícone de fábrica em tons terrosos"
+                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Fábrica de Clientes</p>
+                        <p class="text-sm text-gray-500">Identidade para consultoria</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Core -->
+                <figure class="reveal reveal-11 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-white">
+                        <img src="assets/portfolio/core.webp" alt="Logotipo Core, wordmark preto com traço colorido"
+                             class="w-full h-full object-contain p-6" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Core</p>
+                        <p class="text-sm text-gray-500">Identidade corporativa</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Impulso -->
+                <figure class="reveal reveal-1 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-white">
+                        <img src="assets/portfolio/impulso.png" alt="Logotipo Impulso, ícone geométrico em degradê e wordmark azul"
+                             class="w-full h-full object-contain p-6" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5">
+                        <p class="font-display font-bold text-brand-black">Impulso</p>
+                        <p class="text-sm text-gray-500">Marca e símbolo</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA FINAL ===================== -->
+    <section class="relative py-20 md:py-24 px-6 bg-gradient-to-br from-brand-blue to-brand-blueDark text-white overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+            <div class="blob w-96 h-96 bg-brand-gold -top-20 -right-20" style="opacity:.18"></div>
+            <div class="blob blob-2 w-80 h-80 bg-brand-goldLight bottom-0 -left-16" style="opacity:.12"></div>
+        </div>
+
+        <div class="relative max-w-2xl mx-auto text-center reveal">
+            <h2 class="font-display text-3xl md:text-5xl font-bold mb-4">
+                Quer uma identidade assim para o seu negócio?
+            </h2>
+            <p class="text-lg text-gray-200 leading-relaxed mb-8">
+                Do nanquim à inteligência artificial, a essência continua a mesma: uma marca que representa
+                de verdade o seu negócio. Vamos conversar sobre a sua.
+            </p>
+            <a href="https://wa.me/5515991220741?text=Ol%C3%A1%20Edson%2C%20vi%20seu%20portf%C3%B3lio%20de%20design%20e%20quero%20criar%20uma%20identidade%20visual%20para%20o%20meu%20neg%C3%B3cio"
+               target="_blank" rel="noopener"
+               class="inline-flex items-center justify-center gap-2 bg-white text-brand-blue font-semibold px-8 py-4 rounded-lg shadow-sm transition-all hover:shadow-md hover:-translate-y-0.5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                Falar no WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================== RODAPÉ ===================== -->
+    <footer class="bg-brand-black text-gray-400 py-12 px-6">
+        <div class="max-w-6xl mx-auto">
+
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+
+                <div>
+                    <h3 class="text-white font-bold text-xl mb-3">Edson Egilio</h3>
+                    <p class="text-sm leading-relaxed mb-4">
+                        Marketing e automação com IA para negócios que querem vender mais e perder menos.
+                        Sorocaba e remoto para todo o Brasil.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="https://www.linkedin.com/in/edsonegilio/"
+                           target="_blank" rel="noopener" aria-label="LinkedIn de Edson Egilio"
+                           class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand-blue transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://www.instagram.com/edsonegilio/"
+                           target="_blank" rel="noopener" aria-label="Instagram de Edson Egilio"
+                           class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand-blue transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="https://www.youtube.com/@edsonegilio"
+                           target="_blank" rel="noopener" aria-label="YouTube de Edson Egilio"
+                           class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand-blue transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold mb-3">Navegação</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/#servicos" class="hover:text-white transition-colors">Serviços</a></li>
+                        <li><a href="/portfolio" class="hover:text-white transition-colors">Portfólio</a></li>
+                        <li><a href="/sistemajuridico/" class="hover:text-white transition-colors">Sistema Jurídico</a></li>
+                        <li><a href="https://marketingconsciente.edsonegilio.com.br/" target="_blank" rel="noopener" class="hover:text-white transition-colors">Marketing Consciente</a></li>
+                        <li><a href="/ebook" class="hover:text-white transition-colors">E-book de IA</a></li>
+                        <li><a href="/agente-ia" class="hover:text-white transition-colors">Agentes de IA</a></li>
+                        <li><a href="/#contato" class="hover:text-white transition-colors">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold mb-3">Contato</h4>
+                    <div class="space-y-3 text-sm">
+                        <a href="https://wa.me/5515991220741"
+                           target="_blank" rel="noopener"
+                           class="flex items-center gap-2 hover:text-white transition-colors">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            (15) 99122-0741
+                        </a>
+                        <p class="text-gray-500 text-xs">
+                            Atendimento via WhatsApp<br>
+                            Segunda a Sexta, 9h às 18h
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 mt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-sm text-gray-500">
+                        © 2026 Edson Egilio - Todos os direitos reservados
+                    </p>
+                    <p class="text-sm italic text-brand-gold">
+                        "Negócio forte começa dentro. Marketing é consequência."
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5515991220741?text=Ol%C3%A1%20Edson%2C%20vi%20seu%20portf%C3%B3lio%20de%20design%20e%20quero%20criar%20uma%20identidade%20visual%20para%20o%20meu%20neg%C3%B3cio"
+       target="_blank" rel="noopener" aria-label="Falar no WhatsApp"
+       class="fixed bottom-6 right-6 w-16 h-16 bg-green-500 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 transition-all duration-300 hover:scale-110 z-50 group">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full animate-ping" aria-hidden="true"></span>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // Menu mobile
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIconOpen = document.getElementById('menuIconOpen');
+        const menuIconClose = document.getElementById('menuIconClose');
+        menuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            menuIconOpen.classList.toggle('hidden', !isHidden);
+            menuIconClose.classList.toggle('hidden', isHidden);
+            menuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        mobileMenu.querySelectorAll('a[href^="#"], a[href^="/#"]').forEach(a => a.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            menuIconOpen.classList.remove('hidden');
+            menuIconClose.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        }));
+
+        // Reveal ao rolar — dispara antes do elemento entrar na tela
+        const revealEls = document.querySelectorAll('.reveal');
+        if (reduceMotion || !('IntersectionObserver' in window)) {
+            revealEls.forEach(el => el.classList.add('is-visible'));
+        } else {
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0, rootMargin: '0px 0px 150px 0px' });
+            revealEls.forEach(el => revealObserver.observe(el));
+        }
+
+        // Analytics para cliques nos CTAs de WhatsApp
+        document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+            link.addEventListener('click', function() {
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'click', {
+                        'event_category': 'CTA',
+                        'event_label': this.textContent.trim(),
+                        'transport_type': 'beacon'
+                    });
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
