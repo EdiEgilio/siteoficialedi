@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio de Design Gráfico | Edson Egilio</title>
-    <meta name="description" content="Design gráfico, do nanquim à IA: uma seleção de marcas, identidades visuais e aplicações desenvolvidas por Edson Egilio em mais de 35 anos de carreira.">
+    <meta name="description" content="Design gráfico, do nanquim à IA: marcas, revistas, livros, impressos, campanhas e mídias sociais desenvolvidos por Edson Egilio em mais de 35 anos de carreira.">
     <link rel="canonical" href="https://edsonegilio.com.br/portfolio">
 
     <!-- Open Graph -->
@@ -22,13 +22,13 @@
     <meta property="og:url" content="https://edsonegilio.com.br/portfolio">
     <meta property="og:site_name" content="Egilio Consultoria">
     <meta property="og:title" content="Design Gráfico, do Nanquim à IA | Portfólio de Edson Egilio">
-    <meta property="og:description" content="Mais de 35 anos acompanhando a evolução do design: uma seleção de marcas e identidades visuais criadas por Edson Egilio.">
+    <meta property="og:description" content="Mais de 35 anos acompanhando a evolução do design: marcas, editorial, impressos, campanhas e mídias sociais criados por Edson Egilio.">
     <meta property="og:image" content="https://edsonegilio.com.br/assets/portfolio/arcanjos-fc-emblema.webp">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Design Gráfico, do Nanquim à IA | Portfólio de Edson Egilio">
-    <meta name="twitter:description" content="Mais de 35 anos acompanhando a evolução do design: uma seleção de marcas e identidades visuais criadas por Edson Egilio.">
+    <meta name="twitter:description" content="Mais de 35 anos acompanhando a evolução do design: marcas, editorial, impressos, campanhas e mídias sociais criados por Edson Egilio.">
     <meta name="twitter:image" content="https://edsonegilio.com.br/assets/portfolio/arcanjos-fc-emblema.webp">
 
     <!-- Google Fonts -->
@@ -95,7 +95,7 @@
 
         .reveal {
             opacity: 0;
-            transform: translateY(28px);
+            transform: translateY(26px);
             transition: opacity 0.6s cubic-bezier(.22,1,.36,1), transform 0.6s cubic-bezier(.22,1,.36,1);
             will-change: opacity, transform;
         }
@@ -103,24 +103,23 @@
             opacity: 1;
             transform: translateY(0);
         }
-        .reveal-1.is-visible { transition-delay: .06s; }
-        .reveal-2.is-visible { transition-delay: .12s; }
-        .reveal-3.is-visible { transition-delay: .18s; }
-        .reveal-4.is-visible { transition-delay: .24s; }
-        .reveal-5.is-visible { transition-delay: .30s; }
-        .reveal-6.is-visible { transition-delay: .36s; }
-        .reveal-7.is-visible { transition-delay: .42s; }
-        .reveal-8.is-visible { transition-delay: .48s; }
-        .reveal-9.is-visible { transition-delay: .54s; }
-        .reveal-10.is-visible { transition-delay: .60s; }
-        .reveal-11.is-visible { transition-delay: .66s; }
+        .reveal-1.is-visible { transition-delay: .05s; }
+        .reveal-2.is-visible { transition-delay: .10s; }
+        .reveal-3.is-visible { transition-delay: .15s; }
+        .reveal-4.is-visible { transition-delay: .20s; }
+        .reveal-5.is-visible { transition-delay: .25s; }
+        .reveal-6.is-visible { transition-delay: .30s; }
+        .reveal-7.is-visible { transition-delay: .35s; }
+        .reveal-8.is-visible { transition-delay: .40s; }
+        .reveal-9.is-visible { transition-delay: .45s; }
+        .reveal-10.is-visible { transition-delay: .50s; }
 
         .card-hover {
-            transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+            transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
         }
         .card-hover:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 24px 48px rgba(30, 58, 95, 0.14);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(30, 58, 95, 0.13);
         }
 
         .blob {
@@ -131,7 +130,6 @@
             animation: blobFloat 14s ease-in-out infinite;
         }
         .blob-2 { animation-delay: -5s; animation-duration: 18s; }
-        .blob-3 { animation-delay: -9s; animation-duration: 16s; }
         @keyframes blobFloat {
             0%, 100% { transform: translate(0, 0) scale(1); }
             33% { transform: translate(24px, -28px) scale(1.08); }
@@ -150,6 +148,13 @@
         .portfolio-media:hover img {
             transform: scale(1.045);
         }
+
+        /* trilha de categorias com scroll horizontal no mobile */
+        .cat-rail {
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        .cat-rail::-webkit-scrollbar { display: none; }
 
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
@@ -205,7 +210,7 @@
     </header>
 
     <!-- ===================== HERO ===================== -->
-    <section class="relative flex items-center justify-center bg-gradient-to-br from-brand-nude-50 to-white px-6 pt-36 pb-20 md:pt-44 md:pb-24 overflow-hidden">
+    <section class="relative flex items-center justify-center bg-gradient-to-br from-brand-nude-50 to-white px-6 pt-36 pb-10 md:pt-44 md:pb-12 overflow-hidden">
         <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
             <div class="blob w-80 h-80 bg-brand-gold -top-10 -left-16"></div>
             <div class="blob blob-2 w-96 h-96 bg-brand-blue top-1/4 -right-20"></div>
@@ -226,160 +231,347 @@
 
             <p class="text-base md:text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
                 Da prancheta e do nanquim das redações, passando pelo desktop publishing, até a inteligência
-                artificial de hoje — uma seleção de marcas e identidades visuais desenvolvidas ao longo da
-                carreira, para negócios dos mais diversos setores.
+                artificial de hoje — marcas, revistas, livros, impressos, campanhas e mídias sociais
+                desenvolvidos ao longo da carreira, para negócios dos mais diversos setores.
             </p>
         </div>
     </section>
 
-    <!-- ===================== GRADE DO PORTFÓLIO ===================== -->
-    <section class="py-16 md:py-20 px-6 bg-white">
+    <!-- ===================== TRILHA DE CATEGORIAS ===================== -->
+    <nav aria-label="Categorias do portfólio" class="relative bg-gradient-to-br from-brand-nude-50 to-white px-6 pb-10 md:pb-14">
+        <div class="cat-rail max-w-4xl mx-auto flex gap-2.5 overflow-x-auto">
+            <a href="#identidade" class="shrink-0 bg-white border border-brand-nude-200 text-brand-blue text-sm font-semibold px-4 py-2 rounded-full hover:border-brand-gold transition-colors">Identidade Visual</a>
+            <a href="#editorial" class="shrink-0 bg-white border border-brand-nude-200 text-brand-blue text-sm font-semibold px-4 py-2 rounded-full hover:border-brand-gold transition-colors">Editorial</a>
+            <a href="#impressos" class="shrink-0 bg-white border border-brand-nude-200 text-brand-blue text-sm font-semibold px-4 py-2 rounded-full hover:border-brand-gold transition-colors">Impressos</a>
+            <a href="#politico" class="shrink-0 bg-white border border-brand-nude-200 text-brand-blue text-sm font-semibold px-4 py-2 rounded-full hover:border-brand-gold transition-colors">Marketing Político</a>
+            <a href="#social" class="shrink-0 bg-white border border-brand-nude-200 text-brand-blue text-sm font-semibold px-4 py-2 rounded-full hover:border-brand-gold transition-colors">Mídias Sociais</a>
+            <a href="#ecommerce" class="shrink-0 bg-white border border-brand-nude-200 text-brand-blue text-sm font-semibold px-4 py-2 rounded-full hover:border-brand-gold transition-colors">Loja Virtual</a>
+        </div>
+    </nav>
+
+    <!-- ===================== IDENTIDADE VISUAL ===================== -->
+    <section id="identidade" class="py-16 md:py-20 px-6 bg-white">
         <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10 reveal">
+                <span class="inline-block text-brand-gold font-bold text-xs uppercase tracking-[0.2em] mb-3">01 — Marcas e símbolos</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-brand-black mb-3">Identidade Visual</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Logotipos e aplicações para negócios de setores bem diferentes entre si.</p>
+            </div>
 
-            <div class="grid md:grid-cols-3 gap-6 md:gap-8" style="grid-auto-flow: dense;">
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-5" style="grid-auto-flow: dense;">
 
-                <!-- Arcanjos FC - emblema -->
+                <figure class="reveal reveal-1 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-blueDark">
+                        <img src="assets/portfolio/arcanjos-fc-emblema.webp" alt="Brasão do Arcanjos Futebol Clube" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Arcanjos FC</p><p class="text-xs text-gray-500">Brasão oficial</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-2 group sm:col-span-2 bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[2/1] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/arcanjos-fc-uniforme.webp" alt="Mockup do uniforme de jogo do Arcanjos Futebol Clube" class="w-full h-full object-contain" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Arcanjos FC</p><p class="text-xs text-gray-500">Aplicação em uniforme</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-3 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-blueDark">
+                        <img src="assets/portfolio/cia-horus.webp" alt="Logotipo Cia Horus" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Cia Horus</p><p class="text-xs text-gray-500">Marca e símbolo</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-4 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-emerald-800">
+                        <img src="assets/portfolio/legal-hemp.webp" alt="Logotipo Legal Hemp" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Legal Hemp</p><p class="text-xs text-gray-500">Identidade visual</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-5 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/despertar-ser.webp" alt="Logotipo Despertar Ser" class="w-full h-full object-contain p-3" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Despertar Ser</p><p class="text-xs text-gray-500">Marca para bem-estar</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-6 group sm:col-span-2 bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[2/1] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/despertar-ser-aplicacao.webp" alt="Aplicação da marca Despertar Ser na recepção e papelaria" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Despertar Ser</p><p class="text-xs text-gray-500">Aplicação de marca no ambiente</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-7 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/cafe-preto.webp" alt="Logotipo Café Preto" class="w-full h-full object-contain p-3" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Café Preto</p><p class="text-xs text-gray-500">Bistrô e café</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-8 group sm:col-span-2 bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[2/1] overflow-hidden bg-[#ede3d3]">
+                        <img src="assets/portfolio/cafe-preto-mockup-cartao.webp" alt="Mockup de cartão de visita da marca Café Preto" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Café Preto</p><p class="text-xs text-gray-500">Mockup de cartão de visita</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-9 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/instituto-tropeirismo.webp" alt="Selo do Instituto Cristóvão Pereira de Abreu" class="w-full h-full object-contain p-3" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Instituto Tropeirismo</p><p class="text-xs text-gray-500">Selo institucional</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-10 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/shinki-aikido.webp" alt="Logotipo Shinki Aikido" class="w-full h-full object-contain p-3" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Shinki Aikido</p><p class="text-xs text-gray-500">Identidade para dojo</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-1 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-[#cdbfa8]">
+                        <img src="assets/portfolio/fabrica-de-clientes.webp" alt="Logotipo Fábrica de Clientes" class="w-full h-full object-contain p-3" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Fábrica de Clientes</p><p class="text-xs text-gray-500">Identidade para consultoria</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-2 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-white">
+                        <img src="assets/portfolio/core.webp" alt="Logotipo Core" class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Core</p><p class="text-xs text-gray-500">Identidade corporativa</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-3 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-white">
+                        <img src="assets/portfolio/impulso.png" alt="Logotipo Impulso" class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-3"><p class="font-semibold text-sm text-brand-black">Impulso</p><p class="text-xs text-gray-500">Marca e símbolo</p></figcaption>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EDITORIAL ===================== -->
+    <section id="editorial" class="py-16 md:py-20 px-6 bg-brand-nude-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10 reveal">
+                <span class="inline-block text-brand-gold font-bold text-xs uppercase tracking-[0.2em] mb-3">02 — Revistas e livros</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-brand-black mb-3">Editorial</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Diagramação de revistas e livros — do projeto gráfico à prova final, pronta para gráfica.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 md:gap-7">
+
+                <figure class="reveal reveal-1 group bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-[#1a1a2e]">
+                        <img src="assets/portfolio/revista-ego.webp" alt="Mockup da Revista EGO, diagramação editorial" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Revista EGO</p><p class="text-sm text-gray-500">Diagramação editorial</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-2 group bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[3/1] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/revista-saltinho.webp" alt="Revista Saltinho, páginas sequenciais prontas para gráfica" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Revista Saltinho</p><p class="text-sm text-gray-500">Projeto editorial completo</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-3 group bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-[#2f3b2f]">
+                        <img src="assets/portfolio/livro-poesia.webp" alt="Capa de livro de poesias" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Livro de Poesias</p><p class="text-sm text-gray-500">Projeto de capa</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-4 group bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/livro-aves-capa.webp" alt="Capa aberta do guia de aves da Pousada Ponta do Sol" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Guia de Aves</p><p class="text-sm text-gray-500">Capa — Pousada Ponta do Sol</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-5 group md:col-span-2 bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="flex flex-col sm:flex-row">
+                        <div class="portfolio-media w-full sm:w-64 aspect-[2/3] sm:aspect-auto shrink-0 overflow-hidden bg-brand-nude-200">
+                            <img src="assets/portfolio/livro-aves-interna.webp" alt="Página interna do guia de aves, com foto e ficha da espécie" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                        </div>
+                        <figcaption class="p-5 flex items-center">
+                            <div>
+                                <p class="font-display font-bold text-brand-black text-lg mb-1">Guia de Aves</p>
+                                <p class="text-sm text-gray-500">Página interna, com sistema de ícones para hábitat, porte e ocorrência de cada espécie — um projeto editorial completo, do zero à gráfica.</p>
+                            </div>
+                        </figcaption>
+                    </div>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== IMPRESSOS E CAMPANHAS ===================== -->
+    <section id="impressos" class="py-16 md:py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10 reveal">
+                <span class="inline-block text-brand-gold font-bold text-xs uppercase tracking-[0.2em] mb-3">03 — Gráfica e campanhas</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-brand-black mb-3">Impressos</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Cartões, folders, outdoor, feiras e materiais prontos para produção gráfica.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5" style="grid-auto-flow: dense;">
+
+                <figure class="reveal reveal-1 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/cartao-clinic-club.webp" alt="Cartão de visita Clinic Club" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Clinic Club</p><p class="text-xs text-gray-500">Cartão de visita</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-2 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/cartao-shinki-aikido.webp" alt="Cartão de visita Shinki Aikido" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Shinki Aikido</p><p class="text-xs text-gray-500">Cartão de visita</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-3 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/cartao-legal-hemp.webp" alt="Cartão de visita Legal Hemp" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Legal Hemp</p><p class="text-xs text-gray-500">Cartão de visita</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-4 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-white"><img src="assets/portfolio/cartao-moncoes.webp" alt="Cartão de visita Monções Terraplenagem" class="w-full h-full object-contain p-3" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Monções Terraplenagem</p><p class="text-xs text-gray-500">Cartão de visita</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-5 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-white"><img src="assets/portfolio/cartao-vney.webp" alt="Cartão de visita Vney Agro" class="w-full h-full object-contain p-3" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Vney Agro</p><p class="text-xs text-gray-500">Cartão de visita</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-6 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/papelaria-clinic-club.webp" alt="Papelaria da marca Clinic Club" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Clinic Club</p><p class="text-xs text-gray-500">Papelaria</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-7 group sm:col-span-2 bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[3/1] overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/folder-legal-hemp.webp" alt="Folder institucional Legal Hemp" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Legal Hemp</p><p class="text-xs text-gray-500">Folder institucional</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-8 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/folder-institucional.webp" alt="Folder institucional mockup aberto" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Folder institucional</p><p class="text-xs text-gray-500">Peça impressa</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-9 group sm:col-span-2 bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[3/1] overflow-hidden bg-brand-blueDark"><img src="assets/portfolio/outdoor-real-contabil.webp" alt="Outdoor Real Contábil" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Real Contábil</p><p class="text-xs text-gray-500">Outdoor</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-10 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-square overflow-hidden bg-emerald-900"><img src="assets/portfolio/ebook-legal-hemp.webp" alt="Mockup do ebook Legal Hemp" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Legal Hemp</p><p class="text-xs text-gray-500">Ebook</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-1 group bg-brand-nude-50 rounded-xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[3/4] overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/banner-feira-legal-hemp.webp" alt="Banner de feira Legal Hemp" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-4"><p class="font-semibold text-sm text-brand-black">Legal Hemp</p><p class="text-xs text-gray-500">Banner de feira</p></figcaption>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== MARKETING POLÍTICO ===================== -->
+    <section id="politico" class="py-16 md:py-20 px-6 bg-brand-nude-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10 reveal">
+                <span class="inline-block text-brand-gold font-bold text-xs uppercase tracking-[0.2em] mb-3">04 — Campanhas eleitorais</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-brand-black mb-3">Marketing Político</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Material de campanha para candidatos a cargos eletivos, da identidade à peça de rua.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <figure class="reveal reveal-1 group bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[3/4] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/campanha-100motivos.webp" alt="Material de campanha Vitor Lippi, 100 motivos" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Campanha Vitor Lippi</p><p class="text-sm text-gray-500">Material de panfletagem</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-2 group bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[3/1] sm:aspect-square overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/campanha-lippi.webp" alt="Sistema de campanha Vitor Lippi" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Campanha Vitor Lippi</p><p class="text-sm text-gray-500">Sistema de campanha</p></figcaption>
+                </figure>
+
+                <figure class="reveal reveal-3 group bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[3/4] overflow-hidden bg-brand-nude-200">
+                        <img src="assets/portfolio/santinho-joao-leandro.webp" alt="Santinho de campanha João Leandro" class="w-full h-full object-cover" loading="lazy" decoding="async">
+                    </div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Campanha João Leandro</p><p class="text-sm text-gray-500">Santinho de candidato</p></figcaption>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== MÍDIAS SOCIAIS ===================== -->
+    <section id="social" class="py-16 md:py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10 reveal">
+                <span class="inline-block text-brand-gold font-bold text-xs uppercase tracking-[0.2em] mb-3">05 — Conteúdo para redes</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-brand-black mb-3">Mídias Sociais</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Planejamento visual de posts para clientes de setores diferentes.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+
                 <figure class="reveal reveal-1 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-blueDark">
-                        <img src="assets/portfolio/arcanjos-fc-emblema.webp" alt="Brasão do Arcanjos Futebol Clube, escudo azul e dourado com asas e bola"
-                             class="w-full h-full object-cover" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Arcanjos Futebol Clube</p>
-                        <p class="text-sm text-gray-500">Brasão oficial</p>
-                    </figcaption>
+                    <div class="portfolio-media aspect-[3/1] overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/social-1.webp" alt="Posts de redes sociais para a Cardios" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Cardios</p><p class="text-sm text-gray-500">Conteúdo institucional e eventos</p></figcaption>
                 </figure>
 
-                <!-- Arcanjos FC - uniforme (mockup, wide) -->
-                <figure class="reveal reveal-2 group md:col-span-2 bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[16/9] md:aspect-[21/9] overflow-hidden bg-brand-nude-200">
-                        <img src="assets/portfolio/arcanjos-fc-uniforme.webp" alt="Mockup do uniforme de jogo do Arcanjos Futebol Clube, camisa, calção e meião"
-                             class="w-full h-full object-contain" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Arcanjos Futebol Clube</p>
-                        <p class="text-sm text-gray-500">Aplicação em uniforme de jogo</p>
-                    </figcaption>
+                <figure class="reveal reveal-2 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[3/1] overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/social-2.webp" alt="Posts de redes sociais para Colchões Terapêuticos" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Colchões Terapêuticos</p><p class="text-sm text-gray-500">Conteúdo de bem-estar</p></figcaption>
                 </figure>
 
-                <!-- Cia Horus -->
                 <figure class="reveal reveal-3 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-blueDark">
-                        <img src="assets/portfolio/cia-horus.webp" alt="Logotipo Cia Horus, símbolo de olho estilizado em azul"
-                             class="w-full h-full object-cover" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Cia Horus</p>
-                        <p class="text-sm text-gray-500">Marca e símbolo</p>
-                    </figcaption>
+                    <div class="portfolio-media aspect-[3/1] overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/social-3.webp" alt="Posts de redes sociais para o restaurante Costela da Serra" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Costela da Serra</p><p class="text-sm text-gray-500">Gastronomia e experiência</p></figcaption>
                 </figure>
 
-                <!-- Legal Hemp -->
                 <figure class="reveal reveal-4 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-emerald-800">
-                        <img src="assets/portfolio/legal-hemp.webp" alt="Logotipo Legal Hemp, folha e martelo de juiz em verde"
-                             class="w-full h-full object-cover" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Legal Hemp</p>
-                        <p class="text-sm text-gray-500">Identidade visual</p>
-                    </figcaption>
+                    <div class="portfolio-media aspect-[3/1] overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/social-4.webp" alt="Posts de redes sociais para a marca de produtos naturais Da Fonte" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Da Fonte</p><p class="text-sm text-gray-500">Produtos naturais</p></figcaption>
                 </figure>
 
-                <!-- Despertar Ser -->
-                <figure class="reveal reveal-5 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-nude-200">
-                        <img src="assets/portfolio/despertar-ser.webp" alt="Logotipo Despertar Ser, flor geométrica dourada e cinza"
-                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Despertar Ser</p>
-                        <p class="text-sm text-gray-500">Marca para projeto de bem-estar</p>
-                    </figcaption>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== LOJA VIRTUAL ===================== -->
+    <section id="ecommerce" class="py-16 md:py-20 px-6 bg-brand-nude-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-10 reveal">
+                <span class="inline-block text-brand-gold font-bold text-xs uppercase tracking-[0.2em] mb-3">06 — E-commerce</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-brand-black mb-3">Loja Virtual</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Banners e direção de arte para lojas online.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <figure class="reveal reveal-1 group bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[16/9] overflow-hidden bg-black"><img src="assets/portfolio/ecommerce-valhalla.webp" alt="Banner da loja Up Pulse, campanha Valhalla" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Up Pulse</p><p class="text-sm text-gray-500">Banner de campanha "Valhalla"</p></figcaption>
                 </figure>
 
-                <!-- Café Preto -->
-                <figure class="reveal reveal-6 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-nude-200">
-                        <img src="assets/portfolio/cafe-preto.webp" alt="Logotipo Café Preto, bistrô e café, letras manuscritas em marrom"
-                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Café Preto</p>
-                        <p class="text-sm text-gray-500">Identidade para bistrô e café</p>
-                    </figcaption>
-                </figure>
-
-                <!-- Café Preto - mockup cartão (wide) -->
-                <figure class="reveal reveal-7 group md:col-span-2 bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[16/9] md:aspect-[21/9] overflow-hidden bg-[#ede3d3]">
-                        <img src="assets/portfolio/cafe-preto-mockup-cartao.webp" alt="Mockup de cartão de visita da marca Café Preto sobre superfície clara"
-                             class="w-full h-full object-cover" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Café Preto</p>
-                        <p class="text-sm text-gray-500">Mockup de cartão de visita</p>
-                    </figcaption>
-                </figure>
-
-                <!-- Instituto Tropeirismo -->
-                <figure class="reveal reveal-8 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-nude-200">
-                        <img src="assets/portfolio/instituto-tropeirismo.webp" alt="Selo do Instituto Cristóvão Pereira de Abreu, centro de estudos do tropeirismo"
-                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Instituto Cristóvão Pereira de Abreu</p>
-                        <p class="text-sm text-gray-500">Selo institucional</p>
-                    </figcaption>
-                </figure>
-
-                <!-- Shinki Aikido -->
-                <figure class="reveal reveal-9 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-brand-nude-200">
-                        <img src="assets/portfolio/shinki-aikido.webp" alt="Logotipo Shinki Aikido, emblema circular vermelho"
-                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Shinki Aikido</p>
-                        <p class="text-sm text-gray-500">Identidade para dojo</p>
-                    </figcaption>
-                </figure>
-
-                <!-- Fábrica de Clientes -->
-                <figure class="reveal reveal-10 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-[#cdbfa8]">
-                        <img src="assets/portfolio/fabrica-de-clientes.webp" alt="Logotipo Fábrica de Clientes, ícone de fábrica em tons terrosos"
-                             class="w-full h-full object-contain p-4" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Fábrica de Clientes</p>
-                        <p class="text-sm text-gray-500">Identidade para consultoria</p>
-                    </figcaption>
-                </figure>
-
-                <!-- Core -->
-                <figure class="reveal reveal-11 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-white">
-                        <img src="assets/portfolio/core.webp" alt="Logotipo Core, wordmark preto com traço colorido"
-                             class="w-full h-full object-contain p-6" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Core</p>
-                        <p class="text-sm text-gray-500">Identidade corporativa</p>
-                    </figcaption>
-                </figure>
-
-                <!-- Impulso -->
-                <figure class="reveal reveal-1 group bg-brand-nude-50 rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
-                    <div class="portfolio-media aspect-[4/3] overflow-hidden bg-white">
-                        <img src="assets/portfolio/impulso.png" alt="Logotipo Impulso, ícone geométrico em degradê e wordmark azul"
-                             class="w-full h-full object-contain p-6" loading="lazy" decoding="async">
-                    </div>
-                    <figcaption class="p-5">
-                        <p class="font-display font-bold text-brand-black">Impulso</p>
-                        <p class="text-sm text-gray-500">Marca e símbolo</p>
-                    </figcaption>
+                <figure class="reveal reveal-2 group bg-white rounded-2xl overflow-hidden border border-brand-nude-200 card-hover">
+                    <div class="portfolio-media aspect-[16/9] overflow-hidden bg-brand-nude-200"><img src="assets/portfolio/ecommerce-urban-pulse.webp" alt="Banner da loja Up Pulse, linha Urban Pulse" class="w-full h-full object-cover" loading="lazy" decoding="async"></div>
+                    <figcaption class="p-5"><p class="font-display font-bold text-brand-black">Up Pulse</p><p class="text-sm text-gray-500">Banner de produto "Urban Pulse"</p></figcaption>
                 </figure>
 
             </div>
